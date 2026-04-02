@@ -2,6 +2,8 @@
 
 A Python service that runs on a home server and drives an ESP32-based e-ink picture frame. Every 24 hours it picks a random unused Spanish proverb (*refrán*), generates a piece of AI art representing it via the Poe API, uploads the result to an Immich photo library, and serves the latest image over HTTP to the ESP32.
 
+Inspired by: https://charnley.github.io/blog/2025/04/02/e-ink-ai-esp32-local-art-gallery.html
+
 ---
 
 ## How It Works
